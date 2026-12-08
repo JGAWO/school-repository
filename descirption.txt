@@ -1,0 +1,31 @@
+Klasy i relacje:
+
+Klasa Student:
+Pola: id (unikalny identyfikator), name (imię i nazwisko), lista ocen (grades).
+Każdy student może mieć wiele ocen.
+Klasa Subject:
+Pola: id, name (nazwa przedmiotu), lista wykładowców (lecturers), lista studentów (students).
+Jeden przedmiot może być prowadzony przez wielu wykładowców i mieć wielu studentów.
+Klasa Lecturer:
+Pola: id, name (imię i nazwisko), lista przedmiotów (subjects), lista wystawionych ocen (gradesGiven).
+Wykładowca może prowadzić wiele przedmiotów i wystawiać oceny różnym studentom.
+Klasa Grade:
+Pola: id, student (referencja do obiektu Student), subject (referencja do obiektu Subject), lecturer (referencja do obiektu Lecturer), value (wartość oceny, np. 2.0 - 5.0), date (data wystawienia w formacie yyyy-MM-dd).
+
+Walidacje:
+Ocena musi być w zakresie od 2.0 do 5.0.
+Student nie może być zapisany na przedmiot, którego nie prowadzi żaden wykładowca.
+Wykładowca może wystawić ocenę tylko studentowi zapisanym na przedmiot, który prowadzi.
+
+
+Operacje:
+Dodaj studenta do przedmiotu.
+Dodaj wykładowcę do przedmiotu.
+Wystaw ocenę studentowi (z odpowiednimi walidacjami).
+Wyświetl listę ocen studenta.
+Wyświetl listę studentów zapisanych na dany przedmiot.
+
+Przykładowe dane wejściowe:
+Stwórz kilku studentów, przedmioty i wykładowców.
+Dodaj studentów i wykładowców do przedmiotów.
+Wystaw kilka ocen.
